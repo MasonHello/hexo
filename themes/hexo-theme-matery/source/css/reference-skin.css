@@ -274,3 +274,55 @@ pre[class*="language-"], code[class*="language-"],
 
 /* 说明：第三方「分享」组件（share.min.css）自身用 socialshare 图标字体渲染，
    中文靠字体回退显示，这里不做覆盖，避免图标变成方块。 */
+
+/* ==========================================================================
+   Banner（首页封面 / 文章封面 / 关于页封面）：对齐参考站
+   ---------------------------------------------------------------------------
+   参考站的 rainbow 动画用不透明渐变色（#4a85e9 → #de5448），遮罩会把底图
+   完全盖住，banner 因此呈现为纯渐变；主题默认值是 0.65~0.75 透明度，底图
+   会透出来并染成紫色。这里按参考站取值覆盖，并同步标题行高、副标题字重、
+   文章封面标题字号与社交图标位置。
+   ========================================================================== */
+@-webkit-keyframes rainbow {
+    0%,
+    100% {
+        background: #de5448;
+        background: linear-gradient(45deg, #4a85e9 0%, #de5448 100%);
+        background: -moz-linear-gradient(135deg, #4a85e9 0%, #de5448 100%);
+        background: -webkit-linear-gradient(135deg, #4a85e9 0%, #de5448 100%);
+    }
+}
+
+@keyframes rainbow {
+    0%,
+    100% {
+        background: #de5448;
+        background: linear-gradient(45deg, #4a85e9 0%, #de5448 100%);
+        background: -moz-linear-gradient(135deg, #4a85e9 0%, #de5448 100%);
+        background: -webkit-linear-gradient(135deg, #4a85e9 0%, #de5448 100%);
+    }
+}
+
+.bg-cover .title {
+    line-height: 1.85em;
+}
+
+.bg-cover .description {
+    font-weight: 400;
+}
+
+.bg-cover .post-title {
+    font-size: 3rem;
+}
+
+.post-cover {
+    background-image: linear-gradient(to right, #de5448 0%, #4a85e9 100%) !important;
+}
+
+.cover-social-link {
+    top: 18vh;
+}
+
+.carousel .indicators {
+    padding-bottom: 10px !important;
+}
